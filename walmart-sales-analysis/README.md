@@ -17,6 +17,9 @@ Source: https://www.kaggle.com/datasets/mikhail1681/walmart-sales
 ## Steps
 - Converted text dates to real dates (day-month-year)
 - Checked for duplicate rows: none found
+- Analyzed the sales value
+- compared the weekly sales<img width="189" height="128" alt="ANALYSIS" src="https://github.com/user-attachments/assets/9e90b2cf-376a-4909-a3ff-0fc487dd3a4a" />
+
 - Built pivot tables in Excel
 
 ## Findings
